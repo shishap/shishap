@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe2a0"/><stop offset=".5" stop-color="#d8ac60"/><stop offset="1" stop-color="#8f6628"/>
+    </linearGradient>
+    <radialGradient id="l" cx=".4" cy=".35" r=".75">
+      <stop offset="0" stop-color="#3b3150"/><stop offset="1" stop-color="#14111b"/>
+    </radialGradient>
+  </defs>
+  <path d="M80 80 L112 112" stroke="url(#g)" stroke-width="17" stroke-linecap="round"/>
+  <circle cx="54" cy="54" r="42" fill="url(#l)" stroke="url(#g)" stroke-width="10"/>
+  <!-- a cut gem seen through the lens -->
+  <path d="M54 29 L74 48 L54 81 L34 48 Z" fill="url(#g)"/>
+  <path d="M34 48 H74 M54 29 L45 48 L54 81 L63 48 Z" fill="none" stroke="#14111b" stroke-width="2.5" stroke-linejoin="round" opacity=".55"/>
+  <path d="M26 38 A32 32 0 0 1 42 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+</svg>
