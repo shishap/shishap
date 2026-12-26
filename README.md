@@ -17,4 +17,4 @@ Price check, stash value and market tools for Path of Exile 2, made for GeForce 
 - 🛒 Trade-like search with favorites and price alerts
 - 📈 Currency rates and charts
 
-*In testing. Not public yet.*
+**[Get Exile Vault Cloud](https://github.com/shishap/exile-vault-cloud)** (basic version, still being tested)
